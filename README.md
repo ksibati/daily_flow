@@ -64,27 +64,15 @@ Actions؛ هذا الإصدار للاختبار الجانبي وليس إصد�
 
 ## 📸 صور من التطبيق
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://github.com/user-attachments/assets/fc372492-ccaa-4744-8298-08650d2fc743" width="230" alt="DailyFlow 1"/>
-      </td>
-      <td align="center">
-        <img src="https://github.com/user-attachments/assets/8f4a24d3-0a67-4790-a0f2-4d019619f80c" width="230" alt="DailyFlow 2"/>
-      </td>
-      <td align="center">
-        <img src="https://github.com/user-attachments/assets/fec0acb7-0f01-4f79-86cd-a9dd7982d092" width="230" alt="DailyFlow 3"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="https://github.com/user-attachments/assets/8662d96f-2c8b-4d6a-b96a-53d5226274bf" width="230" alt="DailyFlow 4"/>
-      </td>
-      <td align="center">
-        <img src="https://github.com/user-attachments/assets/2812605e-aec9-47d6-b9d8-20427abf68ce" width="230" alt="DailyFlow 5"/>
-      </td>
-      <td></td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fc372492-ccaa-4744-8298-08650d2fc743" width="180" alt="DailyFlow 1" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/fec0acb7-0f01-4f79-86cd-a9dd7982d092" width="180" alt="DailyFlow 2" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/8662d96f-2c8b-4d6a-b96a-53d5226274bf" width="180" alt="DailyFlow 3" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/2812605e-aec9-47d6-b9d8-20427abf68ce" width="180" alt="DailyFlow 4" />
+</p>
+
+
+
