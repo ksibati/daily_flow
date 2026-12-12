@@ -71,7 +71,7 @@ Actions؛ هذا الإصدار للاختبار الجانبي وليس إصد�
         <img src="https://github.com/user-attachments/assets/fc372492-ccaa-4744-8298-08650d2fc743" width="230" alt="DailyFlow 1"/>
       </td>
       <td align="center">
-        <img src="https://github.com/user-attachments/assets/8f4a24d3-0a67-4790-a0f2-4d019619f80c" width="230" alt="DailyFlow 2"/>
+        <img src="https://github.com" width="230" alt="DailyFlow 2"/>
       </td>
       <td align="center">
         <img src="https://github.com/user-attachments/assets/fec0acb7-0f01-4f79-86cd-a9dd7982d092" width="230" alt="DailyFlow 3"/>
