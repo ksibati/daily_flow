@@ -40,35 +40,37 @@ class _ProfileDialogState extends State<ProfileDialog> {
       canPop: _allowPop || (!widget.isFirstRun && !_isSaving),
       child: AlertDialog(
         title: Text(widget.isFirstRun ? 'مرحبًا بك' : 'الملف الشخصي'),
-        content: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              widget.isFirstRun
-                  ? 'ما الاسم الذي تفضّل أن نناديك به؟'
-                  : 'يمكنك تعديل الاسم الذي يظهر في ملفك وتذكيراتك.',
-            ),
-            const SizedBox(height: 16),
-            TextField(
-              controller: _nameController,
-              autofocus: true,
-              maxLength: 40,
-              textInputAction: TextInputAction.done,
-              decoration: const InputDecoration(
-                labelText: 'الاسم',
-                hintText: 'اكتب اسمك',
-              ),
-              onSubmitted: (_) => _save(),
-            ),
-            if (_error != null) ...[
-              const SizedBox(height: 4),
+        content: SingleChildScrollView(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
               Text(
-                _error!,
-                style: TextStyle(color: Theme.of(context).colorScheme.error),
+                widget.isFirstRun
+                    ? 'ما الاسم الذي تفضّل أن نناديك به؟'
+                    : 'يمكنك تعديل الاسم الذي يظهر في ملفك وتذكيراتك.',
               ),
+              const SizedBox(height: 16),
+              TextField(
+                controller: _nameController,
+                autofocus: true,
+                maxLength: 40,
+                textInputAction: TextInputAction.done,
+                decoration: const InputDecoration(
+                  labelText: 'الاسم',
+                  hintText: 'اكتب اسمك',
+                ),
+                onSubmitted: (_) => _save(),
+              ),
+              if (_error != null) ...[
+                const SizedBox(height: 4),
+                Text(
+                  _error!,
+                  style: TextStyle(color: Theme.of(context).colorScheme.error),
+                ),
+              ],
             ],
-          ],
+          ),
         ),
         actions: [
           if (!widget.isFirstRun)
